@@ -11,5 +11,5 @@ Right now I'm going deep on injection vulnerabilities: SQLi, XSS, SSTI, command 
 ## Find me
 - Portfolio: https://www.leftsinister.in
 - LinkedIn: https://www.linkedin.com/in/sumitkumar-cyber
-- TryHackMe: tryhackme.com/p/LeftSinister
+- TryHackMe: https://tryhackme.com/p/LeftSinister
 - Email: sumitkrdocs@gmail.com

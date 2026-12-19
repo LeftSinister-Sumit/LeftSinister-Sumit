@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sumit 👋
 
-<!--
-**LeftSinister-Sumit/LeftSinister-Sumit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a penetration tester focused on web application security, network and internal system testing, source code review, and configuration review.
 
-Here are some ideas to get you started:
+Right now I'm going deep on injection vulnerabilities: SQLi, XSS, SSTI, command injection, XXE, and CRLF.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Work
+- [OWASP Juice Shop Assessment](link to repo): 6 findings, including SQLi login bypass and broken access control
+- [DVWA Assessment](link to repo): 5 findings, including command injection RCE across 3 security levels
+
+## Find me
+- Portfolio: https://www.leftsinister.in
+- LinkedIn: https://www.linkedin.com/in/sumitkumar-cyber
+- TryHackMe: tryhackme.com/p/LeftSinister
+- Email: sumitkrdocs@gmail.com
